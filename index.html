@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Social Daddy | Leading Creative Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+      :root {
+        --teal-accent: #00C2CB;
+        --dark-navy: #050709;
+      }
+      body {
+        font-family: 'Montserrat', sans-serif;
+        background-color: #ffffff;
+        color: #050709;
+        margin: 0;
+      }
+      .teal-accent { color: var(--teal-accent); }
+      .bg-teal-accent { background-color: var(--teal-accent); }
+      .border-teal-accent { border-color: var(--teal-accent); }
+      .bg-dark-navy { background-color: var(--dark-navy); }
+      
+      .text-creativity {
+        font-size: clamp(4rem, 18vw, 15rem);
+        line-height: 0.75;
+        letter-spacing: -0.06em;
+        font-weight: 900;
+        text-transform: lowercase;
+        mix-blend-mode: difference;
+      }
+      
+      .scrollbar-hide::-webkit-scrollbar { display: none; }
+      .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+      .hover-lift {
+        transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s ease;
+      }
+      .hover-lift:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+      }
+    </style>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
